@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import NavLink from './nav-link';
 
 import logoImg from '@/assets/logo.png';
 import classes from './main-header.module.css';
@@ -14,14 +15,14 @@ export default function MainHeader() {
                     <Image src={logoImg} alt="A plate with food on it" loading="eager" />
                     NextLevel Food
                 </Link>
-                
+
                 <nav className={classes.nav}>
                     <ul>
                         <li>
-                            <Link href="/meals">Browse Meals</Link>
+                            <NavLink href="/meals">Browse Meals</NavLink>
                         </li>
                         <li>
-                            <Link href="/community">Foodies Community</Link>
+                            <NavLink href="/community">Foodies Community</NavLink>
                         </li>
                     </ul>
                 </nav>
